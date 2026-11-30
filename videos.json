@@ -1,13 +1,5 @@
 [
   {
-    "title": "Les Focus de la CREIA (webinaire) : P2IA Cycle 3 - Lot mathématiques",
-    "url": "https://podeduc.apps.education.fr/video/153360-les-focus-de-la-creia-webinaire-p2ia-cycle-3-lot-mathematiques/",
-    "date": "2026-06-26T15:26:49.000Z",
-    "thumbnail": "https://podeduc.apps.education.fr/media/cache/ec/ee/eceea15f977a2a14bb2724ce548533ab.png",
-    "category": "p2ia",
-    "categoryLabel": "P2IA • Mathématiques"
-  },
-  {
     "title": "Les Focus de la CREIA (webinaire) : P2IA Cycle 3 - Lot mathématiques - ORIGAMIA",
     "url": "https://podeduc.apps.education.fr/video/153209-les-focus-de-la-creia-webinaire-p2ia-cycle-3-lot-mathematiques-origamia/",
     "date": "2026-06-25T17:30:13.000Z",
@@ -40,14 +32,6 @@
     "categoryLabel": "P2IA • Langues vivantes"
   },
   {
-    "title": "Les Focus de la CREIA (webinaire) : P2IA Cycle 3 - Lot langues vivantes",
-    "url": "https://podeduc.apps.education.fr/video/152611-les-focus-de-la-creia-webinaire-p2ia-cycle-3-lot-langues-vivantes/",
-    "date": "2026-06-23T09:41:23.000Z",
-    "thumbnail": "https://podeduc.apps.education.fr/media/cache/61/9d/619d34bad4781f28bd6cee3eb940fc5c.png",
-    "category": "p2ia",
-    "categoryLabel": "P2IA • Langues vivantes"
-  },
-  {
     "title": "Les Focus de la CREIA (webinaire) : P2IA Cycle 3 - Lot français - EXPLIQ",
     "url": "https://podeduc.apps.education.fr/video/150273-les-focus-de-la-creia-webinaire-p2ia-cycle-3-lot-francais-expliq/",
     "date": "2026-06-11T14:53:31.000Z",
@@ -59,14 +43,6 @@
     "title": "Les Focus de la CREIA (webinaire) : P2IA Cycle 3 - Lot français - EDUMALIN",
     "url": "https://podeduc.apps.education.fr/video/150272-les-focus-de-la-creia-webinaire-p2ia-cycle-3-lot-francais-edumalin/",
     "date": "2026-06-11T14:51:30.000Z",
-    "thumbnail": "https://podeduc.apps.education.fr/media/cache/45/30/45307209575f6a7917350e31669e3819.png",
-    "category": "p2ia",
-    "categoryLabel": "P2IA • Français"
-  },
-  {
-    "title": "Les Focus de la CREIA (webinaire) : P2IA Cycle 3 - Lot français",
-    "url": "https://podeduc.apps.education.fr/video/150271-les-focus-de-la-creia-webinaire-p2ia-cycle-3-lot-francais/",
-    "date": "2026-06-11T14:48:38.000Z",
     "thumbnail": "https://podeduc.apps.education.fr/media/cache/45/30/45307209575f6a7917350e31669e3819.png",
     "category": "p2ia",
     "categoryLabel": "P2IA • Français"
@@ -91,14 +67,6 @@
     "title": "Les Focus de la CREIA (webinaire) : IA et Éducation, focus sur la recherche, capsule brochure IA et Education (2026)",
     "url": "https://podeduc.apps.education.fr/video/148366-les-focus-de-la-creia-webinaire-ia-et-education-focus-sur-la-recherche-capsule-brochure-ia-et-education-2026/",
     "date": "2026-06-02T14:37:12.000Z",
-    "thumbnail": "https://podeduc.apps.education.fr/media/cache/4a/5d/4a5df1c55418c1d33697fbca4921c2ac.png",
-    "category": "recherche",
-    "categoryLabel": "Recherche & Observatoire"
-  },
-  {
-    "title": "Les Focus de la CREIA (webinaire) : IA et Éducation, focus sur la recherche",
-    "url": "https://podeduc.apps.education.fr/video/141480-les-focus-de-la-creia-webinaire-ia-et-education-focus-sur-la-recherche/",
-    "date": "2026-04-17T08:55:25.000Z",
     "thumbnail": "https://podeduc.apps.education.fr/media/cache/4a/5d/4a5df1c55418c1d33697fbca4921c2ac.png",
     "category": "recherche",
     "categoryLabel": "Recherche & Observatoire"
@@ -227,14 +195,6 @@
     "title": "Les Focus de la CREIA (webinaire) : Mettre en oeuvre le cadre d'usage - DRANE LYON",
     "url": "https://podeduc.apps.education.fr/video/117540-les-focus-de-la-creia-webinaire-mettre-en-oeuvre-le-cadre-dusage-drane-lyon/",
     "date": "2025-12-16T09:26:01.000Z",
-    "thumbnail": "https://podeduc.apps.education.fr/media/cache/61/ab/61abf5cfe58bfcc38dc257caa75ee954.jpg",
-    "category": "cadre",
-    "categoryLabel": "Cadre & territoires"
-  },
-  {
-    "title": "Les Focus de la CREIA (webinaire) : Mettre en oeuvre le cadre d'usage : retour d'expérience académique",
-    "url": "https://podeduc.apps.education.fr/video/116666-les-focus-de-la-creia-webinaire-mettre-en-oeuvre-le-cadre-dusage-retour-dexperience-academique/",
-    "date": "2025-12-11T14:23:24.000Z",
     "thumbnail": "https://podeduc.apps.education.fr/media/cache/61/ab/61abf5cfe58bfcc38dc257caa75ee954.jpg",
     "category": "cadre",
     "categoryLabel": "Cadre & territoires"
